@@ -496,7 +496,7 @@
     <string name="friday_short">周五</string>
     <string name="saturday_short">周六</string>
     <string name="sunday_short">周日</string>
-    <string name="cta_dont_kill_my_app_info">桥哥精选</string>
+    <string name="cta_dont_kill_my_app_info">桥哥推荐</string>
     <!--    DecimalFormatterImpl -->
     <!--    Playback-->
 </resources>
